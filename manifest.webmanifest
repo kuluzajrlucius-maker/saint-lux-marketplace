@@ -1,0 +1,10 @@
+{
+  "name": "SAINT LUX Marketplace",
+  "short_name": "SAINT LUX",
+  "description": "A marketplace connecting buyers and suppliers.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#090a0d",
+  "theme_color": "#090a0d",
+  "icons": []
+}
